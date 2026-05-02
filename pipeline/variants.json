@@ -1,0 +1,18 @@
+{
+  "variants": [
+    {
+      "id": "v001",
+      "character_type": "female_vtuber",
+      "concept": "stream-ready cute icon with memorable pink identity",
+      "style": "clean_commercial_anime",
+      "palette": "pink_white_black",
+      "ornament": "minimal_heart_ribbon_accent",
+      "hair_focus": "high",
+      "face_focus": "highest",
+      "notes": "Prioritize face readability, eye charm, bangs silhouette, hair gloss and strand depth over outfit complexity. Outfit should stay simple with one tasteful accent.",
+      "outfit": "outfit_v001.png",
+      "hair": "hair_v001.png",
+      "eyes": "eyes_v001.png"
+    }
+  ]
+}
