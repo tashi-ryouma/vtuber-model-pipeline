@@ -1,0 +1,22 @@
+{
+  "global": {
+    "negative": "lowres, blurry, muddy colors, cheap ai look, overprocessed texture, broken highlights, noisy edges, artifact, text, watermark, logo, photoreal skin, uncanny face",
+    "quality_tags": "masterpiece quality, production-ready anime texture, clean rendering, polished commercial vtuber style, coherent lighting, premium finish"
+  },
+  "outfit": {
+    "template": "{quality_tags}. Design a SIMPLE but attractive VTuber outfit texture focused on readability in livestream. character={character_type}, concept={concept}, style={style}, palette={palette}, ornament={ornament}. Keep base design minimal (white/black/pink harmony), add only one elegant accent element, subtle fabric depth, clean seam logic, soft toon shading, no clutter, no scene background.",
+    "style_options": ["clean_commercial_anime"],
+    "palette_options": ["pink_white_black"],
+    "ornament_options": ["minimal_heart_ribbon_accent"]
+  },
+  "hair": {
+    "template": "{quality_tags}. Create premium anime VTuber HAIR texture focused on pink signature identity. character={character_type}, concept={concept}, style={style}, palette={palette}. Prioritize glossy highlight control, natural strand clumping, layered depth from roots to tips, soft yet clear gradient transitions, believable anisotropic shine flow, high readability for bangs/front hair silhouette, texture-card friendly details, no background scene.",
+    "style_options": ["clean_commercial_anime"],
+    "palette_options": ["pink_rose_gradient"]
+  },
+  "eyes": {
+    "template": "{quality_tags}. Create premium anime VTuber EYE iris texture with strong streaming appeal. character={character_type}, concept={concept}, style={style}, palette={palette}. Emphasize cute but memorable pink eyes, clear pupil structure, moist glossy feeling, layered highlights, sparkle clusters, defined limbal ring, balanced contrast for webcam-sized visibility, avoid harsh noise, no face/background scene.",
+    "style_options": ["clean_commercial_anime"],
+    "palette_options": ["pink_crystal"]
+  }
+}

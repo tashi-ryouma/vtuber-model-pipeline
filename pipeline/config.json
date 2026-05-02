@@ -1,0 +1,31 @@
+{
+  "base_vrm": "assets/base/avatar_base.vrm",
+  "blender_base_blend": "build/blend/base.blend",
+  "output_root": "build",
+  "resolution": 1024,
+  "backend": "openai_image",
+  "openai": {
+    "model": "gpt-image-1",
+    "size": "1024x1024",
+    "background": "transparent",
+    "output_format": "png",
+    "quality": "high"
+  },
+  "material_map": {
+    "outfit": [
+      "MToonBody",
+      "Body",
+      "FaceBody"
+    ],
+    "hair": [
+      "MToonHair",
+      "Hair"
+    ],
+    "eyes": [
+      "MToonFace",
+      "Face",
+      "Eyes"
+    ]
+  },
+  "blender_executable": "blender"
+}
